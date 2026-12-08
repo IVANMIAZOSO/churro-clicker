@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Churro Clicker: el juego clicker de churros gratis online</title>
+<meta name="description" content="Juega gratis a Churro Clicker: haz churros, contrata abuelas churreras, abre churrerías y conquista el universo. Juego incremental sin descargas que guarda tu partida.">
+<link rel="canonical" href="https://ivanmiazoso.github.io/churro-clicker/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Churro Clicker: el juego clicker de churros gratis online">
+<meta property="og:description" content="Juega gratis a Churro Clicker: haz churros, contrata abuelas churreras, abre churrerías y conquista el universo. Juego incremental sin descargas que guarda tu partida.">
+<meta property="og:url" content="https://ivanmiazoso.github.io/churro-clicker/">
+<meta property="og:image" content="https://ivanmiazoso.github.io/churro-clicker/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b6bcb">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Churro Clicker", "url": "https://ivanmiazoso.github.io/churro-clicker/", "description": "Juego clicker de churros", "applicationCategory": "GameApplication", "operatingSystem": "Any", "inLanguage": "es-ES", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Se guarda mi partida?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, automáticamente en tu navegador. Si cierras la pestaña, sigues produciendo churros mientras no estás (hasta 8 horas)."}}, {"@type": "Question", "name": "¿Es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, totalmente gratis y sin descargas."}}, {"@type": "Question", "name": "¿Cómo consigo churros más rápido?", "acceptedAnswer": {"@type": "Answer", "text": "Compra mejoras que producen churros solas y usa los clics dorados cuando aparezcan."}}]}</script>
+<style>.up{display:flex;align-items:center;gap:.7rem;width:100%;text-align:left;background:#fff;color:var(--ink);border:2px solid var(--line);padding:.6rem .8rem}.up:disabled{opacity:.45}.up .e{font-size:1.8rem}.up .n{font-weight:800}.up .o{margin-left:auto;font-weight:800;font-size:1.2rem}#churro:active{transform:scale(.92)}.pop{position:fixed;pointer-events:none;font-weight:800;color:#b45309;animation:up .8s forwards;z-index:60}@keyframes up{to{transform:translateY(-60px);opacity:0}}</style><script>window.UPG=[["🍫", "Taza de chocolate", 15, 0.1], ["👵", "Abuela churrera", 100, 1], ["🛒", "Carrito de feria", 1100, 8], ["🏪", "Churrería de barrio", 12000, 47], ["🏭", "Fábrica de churros", 130000, 260], ["🚚", "Flota de reparto", 1400000, 1400], ["🌍", "Franquicia mundial", 20000000, 7800], ["🚀", "Churros espaciales", 330000000, 44000]];</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="./">🥖 Churro Clicker</a></div></header>
+<main class="wrap">
+<section class="hero">
+<span class="badge">Juego gratis · Sin descargas</span>
+<h1>Churro Clicker 🥖☕</h1>
+<p class="lead">Toca el churro, compra mejoras y conviértete en el emperador churrero del universo.</p>
+</section>
+<p id="gracias" class="note hidden">✅ ¡Gracias! Hemos recibido tu mensaje y te responderemos pronto.</p>
+
+<section class="card" style="text-align:center">
+<div class="big" style="font-size:2.2rem;font-weight:800" id="count">0 churros</div>
+<div class="muted" id="cps">0 por segundo</div>
+<button type="button" id="churro" aria-label="Haz churros" style="background:none;border:0;font-size:7rem;line-height:1;padding:.4rem;cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent;transition:transform .05s">🥖</button>
+<p class="note hidden" id="offline"></p>
+<div class="hint">¡Toca el churro! (+<span id="per">1</span> por toque)</div>
+<button type="button" id="golden" class="hidden" style="position:fixed;z-index:50;font-size:2.6rem;background:none;border:0">✨</button>
+</section>
+<section class="card"><h2>Mejoras</h2><div id="shop" style="display:grid;gap:.5rem"></div>
+<div class="row-actions"><button type="button" id="clickup" class="secondary"></button></div></section>
+<section class="card" style="text-align:center"><p id="rank" style="font-weight:700"></p><div class="row-actions" style="justify-content:center"><button type="button" class="btn green" id="share">📤 Presumir de churros</button><button type="button" class="secondary" id="reset">Reiniciar</button></div></section>
+<div class="ad-slot" data-slot="top"></div>
+<section class="card"><h2>El clicker más español</h2><p><strong>Churro Clicker</strong> es un juego incremental gratis: empieza haciendo churros a mano, contrata abuelas churreras, abre churrerías y conquista el universo con churros espaciales. Sin descargas, funciona en el móvil y guarda tu partida automáticamente.</p></section>
+<section class="card"><h2>Preguntas frecuentes</h2><details><summary>¿Se guarda mi partida?</summary><p>Sí, automáticamente en tu navegador. Si cierras la pestaña, sigues produciendo churros mientras no estás (hasta 8 horas).</p></details><details><summary>¿Es gratis?</summary><p>Sí, totalmente gratis y sin descargas.</p></details><details><summary>¿Cómo consigo churros más rápido?</summary><p>Compra mejoras que producen churros solas y usa los clics dorados cuando aparezcan.</p></details></section>
+</main>
+<footer><div class="wrap">
+<p>Juego gratuito. Tu partida se guarda solo en tu navegador.</p>
+<p>🔥 <a href="https://ivanmiazoso.github.io/">Más webs gratis: juegos, configuradores y calculadoras</a> <span id="visit-count" class="hidden"></span></p>
+<p><a href="privacidad.html">Privacidad y cookies</a> · Actualizado: diciembre de 2026</p>
+</div></footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
